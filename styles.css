@@ -294,6 +294,11 @@ a:hover {
   font-size: 13px;
 }
 
+.btn-nav-cta {
+  padding: 8px 14px;
+  font-size: 13px;
+}
+
 .btn-outline:hover {
   background: var(--paper-200);
   color: var(--ink-900);
@@ -1686,7 +1691,7 @@ a:hover {
   }
 }
 
-@media (max-width: 1040px) {
+@media (max-width: 1140px) {
   .nav-links,
   .header-actions .btn-outline {
     display: none;
@@ -1721,6 +1726,15 @@ a:hover {
 }
 
 @media (max-width: 560px) {
+  .brand-sub {
+    display: none;
+  }
+
+  .btn-nav-cta {
+    padding: 7px 11px;
+    font-size: 12px;
+  }
+
   .hero-kpis,
   .access-strip,
   .impact-cards,
