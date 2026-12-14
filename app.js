@@ -9,7 +9,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initBodaccChart();
   initScenarioSwitcher();
   initInseeChart();
-  initSimulator();
   initSourceFilters();
   initActions();
 });
@@ -328,52 +327,7 @@ function initInseeChart() {
   render('poverty');
 }
 
-/* 7. Simulateur cumulé sur la durée du contrat (1 à 10 ans) */
-function initSimulator() {
-  const sliderCa = document.getElementById('sliderCa');
-  const sliderJobs = document.getElementById('sliderJobs');
-  const sliderYears = document.getElementById('sliderYears');
-  if (!sliderCa || !sliderJobs || !sliderYears) return;
-
-  const outCa = document.getElementById('outCa');
-  const outJobs = document.getElementById('outJobs');
-  const outYears = document.getElementById('outYears');
-
-  const simTotalCa = document.getElementById('simTotalCa');
-  const simTotalCaNote = document.getElementById('simTotalCaNote');
-  const simJobsYears = document.getElementById('simJobsYears');
-  const simJobsNote = document.getElementById('simJobsNote');
-  const simMeals = document.getElementById('simMeals');
-
-  const fmtDec = new Intl.NumberFormat('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 2 });
-  const fmtInt = new Intl.NumberFormat('fr-FR');
-
-  function update() {
-    const ca = parseFloat(sliderCa.value); // M€ HT / an
-    const jobs = parseInt(sliderJobs.value, 10);
-    const years = parseInt(sliderYears.value, 10);
-
-    outCa.textContent = `${fmtDec.format(ca)} M€ / an`;
-    outJobs.textContent = `${jobs} CDI`;
-    outYears.textContent = years === 1 ? '1 an' : `${years} ans`;
-
-    const totalCa = ca * years;
-    const jobsYears = jobs * years;
-    // Ticket moyen 27 € TTC -> ~24,55 € HT (TVA restauration 10 %)
-    const meals = Math.round(((totalCa * 1_000_000) / (27 / 1.1)) / 1000) * 1000;
-
-    simTotalCa.textContent = `${fmtDec.format(totalCa)} M€ HT`;
-    simTotalCaNote.textContent = `Chiffre d'affaires généré en cœur de ville sur ${years === 1 ? '1 an' : `${years} ans`} (hors investissement initial)`;
-    simJobsYears.textContent = `${fmtInt.format(jobsYears)} emplois-ans`;
-    simJobsNote.textContent = `${jobs} salaires CDI versés chaque mois localement + emplois étudiants`;
-    simMeals.textContent = `~${fmtInt.format(meals)}`;
-  }
-
-  [sliderCa, sliderJobs, sliderYears].forEach((s) => s.addEventListener('input', update));
-  update();
-}
-
-/* 8. Filtres sur l'index des sources */
+/* 7. Filtres sur l'index des sources */
 function initSourceFilters() {
   const pills = document.querySelectorAll('.filter-pill');
   const items = document.querySelectorAll('.source-item');

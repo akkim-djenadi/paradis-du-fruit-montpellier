@@ -47,7 +47,7 @@
             <li><a href="#test-terrasse">Test terrasse</a></li>
             <li><a href="#comparatif">Comparatif</a></li>
             <li><a href="#enjeu-social">Enjeu social</a></li>
-            <li><a href="#simulateur">Simulateur</a></li>
+            <li><a href="#consequences">Conséquences</a></li>
             <li><a href="#sources">Sources</a></li>
           </ul>
         </nav>
@@ -675,16 +675,15 @@
         </div>
       </section>
 
-      <!-- SECTION 05 : 3 CONSÉQUENCES & SIMULATEUR 10 ANS -->
-      <section class="section" id="simulateur">
+      <!-- SECTION 05 : 3 CONSÉQUENCES DIRECTES -->
+      <section class="section" id="consequences">
         <div class="container">
           <div class="section-header reveal">
-            <div class="section-kicker">05 • Conséquences directes &amp; manque à gagner cumulé</div>
-            <h2>Trois effets contre-productifs immédiats — et ce que Montpellier perd sur la durée du contrat</h2>
+            <div class="section-kicker">05 • Conséquences sociales et économiques directes</div>
+            <h2>Les trois conséquences contre-productives du blocage</h2>
             <p class="section-intro">
-              Au-delà de l'ouverture elle-même, le contrat de franchise porte sur <strong>10 ans</strong>.
-              Refuser la terrasse revient à renoncer délibérément à une décennie d'activité économique,
-              d'emplois locaux et de recettes municipales.
+              Refuser l'autorisation de terrasse au 10, place de la Comédie produit immédiatement
+              trois effets directs pour l'emploi, la mixité sociale et l'égalité devant le domaine public.
             </p>
           </div>
 
@@ -720,92 +719,6 @@
                 maintient un local vide et prive la mairie de redevances.
               </p>
             </article>
-          </div>
-
-          <!-- Simulateur interactif basé sur les fourchettes du cahier des charges -->
-          <div class="simulator-box reveal">
-            <div class="panel-head" style="margin-bottom: 26px;">
-              <div>
-                <h3 class="panel-title">Simulateur d'activité bloquée (paramètres du cahier des charges)</h3>
-                <p class="panel-sub">
-                  Ajustez les paramètres dans les fourchettes officielles Bertrand Franchise &amp; Kapp Retail pour mesurer l'activité non créée sur la durée du contrat.
-                </p>
-              </div>
-            </div>
-
-            <div class="simulator-grid">
-              <div class="slider-group">
-                <div class="slider-control">
-                  <label for="sliderCa">
-                    <span>Chiffre d'affaires annuel cible (HT)</span>
-                    <output id="outCa" class="tabular">2,35 M€ / an</output>
-                  </label>
-                  <input type="range" id="sliderCa" min="2.20" max="2.50" step="0.05" value="2.35" />
-                  <div class="slider-bounds">
-                    <span>2,20 M€ (seuil an 2)</span>
-                    <span>2,50 M€ (flagship centre-ville)</span>
-                  </div>
-                </div>
-
-                <div class="slider-control">
-                  <label for="sliderJobs">
-                    <span>Effectif direct en CDI</span>
-                    <output id="outJobs" class="tabular">28 CDI</output>
-                  </label>
-                  <input type="range" id="sliderJobs" min="25" max="30" step="1" value="28" />
-                  <div class="slider-bounds">
-                    <span>25 CDI (min. cahier des charges)</span>
-                    <span>30 CDI (benchmark Kapp Retail)</span>
-                  </div>
-                </div>
-
-                <div class="slider-control">
-                  <label for="sliderYears">
-                    <span>Horizon de projection (contrat 10 ans)</span>
-                    <output id="outYears" class="tabular">10 ans</output>
-                  </label>
-                  <input type="range" id="sliderYears" min="1" max="10" step="1" value="10" />
-                  <div class="slider-bounds">
-                    <span>1 an</span>
-                    <span>10 ans (durée du contrat)</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="sim-results" aria-live="polite">
-                <div class="sim-card primary">
-                  <div class="sim-card-label">Activité économique cumulée</div>
-                  <div class="sim-card-val tabular" id="simTotalCa">23,5 M€ HT</div>
-                  <div class="sim-card-note" id="simTotalCaNote">
-                    Chiffre d'affaires généré en cœur de ville sur 10 ans (hors investissement initial)
-                  </div>
-                </div>
-
-                <div class="sim-card">
-                  <div class="sim-card-label">Investissement privé direct</div>
-                  <div class="sim-card-val tabular">1,2 – 1,4 M€</div>
-                  <div class="sim-card-note">
-                    Injecté immédiatement en travaux, aménagement et équipements locaux (dont 300 k€ d'apport)
-                  </div>
-                </div>
-
-                <div class="sim-card">
-                  <div class="sim-card-label">Emplois-années en CDI</div>
-                  <div class="sim-card-val tabular" id="simJobsYears">280 emplois-ans</div>
-                  <div class="sim-card-note" id="simJobsNote">
-                    28 salaires CDI versés chaque mois localement + emplois étudiants
-                  </div>
-                </div>
-
-                <div class="sim-card">
-                  <div class="sim-card-label">Repas accessibles servis (~27 € TTC)</div>
-                  <div class="sim-card-val tabular" id="simMeals">~957 000</div>
-                  <div class="sim-card-note">
-                    Estimation sur base du ticket moyen officiel (27 € TTC, TVA restauration 10 %)
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </section>

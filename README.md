@@ -8,7 +8,7 @@ Site éditorial et dossier interactif démontrant, données officielles à l'app
 - **Test terrasse interactif** : comparaison dynamique *Avec terrasse* vs *Sans terrasse* face au seuil de rentabilité (2,20 M€ HT) et à la référence mitoyenne.
 - **Comparatif n°8 vs n°10** : mise en parallèle factuelle du Grand Café Riche (8, Comédie — ~2,90 M€) et du projet Le Paradis du Fruit (10, Comédie).
 - **Enjeu social (INSEE)** : pauvreté (31,0 %, 74 191 personnes) et chômage (18,3 %) à Montpellier face au département et à la France.
-- **Simulateur sur 10 ans** : projection ajustable dans les fourchettes du cahier des charges Bertrand Franchise (CA 2,20–2,50 M€ HT, 25–30 CDI, durée 1 à 10 ans).
+- **Conséquences directes & synthèse décisionnelle** : impacts emploi, mixité sociale et égalité devant le domaine public.
 - **Index des 12 sources vérifiables** : filtrable par catégorie, avec liens directs cliquables et export PDF / impression intégré.
 
 ## Publier sur GitHub puis déployer sur Vercel
